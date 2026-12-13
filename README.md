@@ -60,3 +60,7 @@ Real-world examples are the examples you see around you on a regular basis, such
 ## Contact(s)/ Contributor(s)
 1. Sanjeev Jaiswal
 2. Deepraj Baidya
+
+## About the author
+
+Created by [Sanjeev Jaiswal](https://sanjeevjaiswal.com), an independent [security advisor for startups](https://sanjeevjaiswal.com/startup-security-advisor/). Connect on [LinkedIn](https://www.linkedin.com/in/jassics/).
