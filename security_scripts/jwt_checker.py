@@ -18,7 +18,7 @@ import sys
 import time
 
 HASHES = {"HS256": hashlib.sha256, "HS384": hashlib.sha384, "HS512": hashlib.sha512}
-COMMON_SECRETS = ["secret", "password", "changeme", "jwt_secret", "your-256-bit-secret", "supersecret", "123456", "key", "admin", "test"]
+COMMON_SECRETS = ("secret", "password", "changeme", "jwt_secret", "your-256-bit-secret", "supersecret", "123456", "key", "admin", "test")
 SENSITIVE = ("password", "passwd", "ssn", "credit_card", "card_number", "secret")
 DAY = 24 * 60 * 60
 
