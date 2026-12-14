@@ -1,0 +1,6 @@
+# Fake values for practice. The AWS key is the example from AWS documentation.
+aws_access_key_id = AKIAIOSFODNN7EXAMPLE
+db_password = "Tr0ub4dor-fake-9xQ"
+api_key = "your-api-key-here"
+password = "${DB_PASSWORD}"
+timeout = "30seconds"

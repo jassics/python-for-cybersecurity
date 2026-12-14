@@ -126,3 +126,6 @@ venv.bak/
 
 # Ignore mp3
 *.mp3
+
+# Practice data for security_scripts
+!security_scripts/sample_data/*
