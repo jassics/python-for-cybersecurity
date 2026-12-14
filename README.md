@@ -1,8 +1,8 @@
 # Python for cybersecurity
 
-Learn Python by reading and running small scripts, then use it for security work. This repository has 108 scripts. It starts with the basics, moves on to everyday automation, and introduces security tasks such as checking a site's HTTP headers, scanning ports with Nmap and writing Burp Suite extensions.
+Learn Python by reading and running small scripts, then use it for security work. This repository has more than 120 scripts. It starts with the basics, moves on to everyday automation, and finishes with practical security scripts: finding leaked secrets, analyzing logs, checking JWTs and certificates, and spotting risky code.
 
-It is for beginners in Python who want to work in cybersecurity. Most of the scripts teach general Python. The security section is small and still growing, and [contributions](https://github.com/jassics/python-for-cybersecurity/blob/master/CONTRIBUTING.md) are welcome.
+It is for beginners in Python who want to work in cybersecurity. If you already know some Python, go straight to the [security scripts](https://github.com/jassics/python-for-cybersecurity/tree/master/security_scripts). [Contributions](https://github.com/jassics/python-for-cybersecurity/blob/master/CONTRIBUTING.md) are welcome.
 
 ## What is in this repository
 
@@ -11,6 +11,7 @@ It is for beginners in Python who want to work in cybersecurity. Most of the scr
 | [`basic_concepts`](https://github.com/jassics/python-for-cybersecurity/tree/master/basic_concepts) | Numbers, strings, loops, data structures, functions, files, regex, classes and modules |
 | [`exercises`](https://github.com/jassics/python-for-cybersecurity/tree/master/exercises) | Short problems such as prime numbers, two sum and an in-memory database |
 | [`real_world_examples`](https://github.com/jassics/python-for-cybersecurity/tree/master/real_world_examples) | Everyday automation: link extraction, passwords and OTPs, PDFs, QR codes, speech and images |
+| [`security_scripts`](https://github.com/jassics/python-for-cybersecurity/tree/master/security_scripts) | 14 tested scripts for log analysis, secrets, JWTs, TLS, phishing links, code review and more, with no packages to install |
 | [`web_security`](https://github.com/jassics/python-for-cybersecurity/tree/master/web_security) | HTTP header checks, port scanning with Nmap and Burp Suite extensions |
 | [`cryptography`](https://github.com/jassics/python-for-cybersecurity/tree/master/cryptography) | Encrypting and decrypting a message with Fernet |
 | [`projects`](https://github.com/jassics/python-for-cybersecurity/tree/master/projects) | Two larger apps: a GitHub bot and a music player |
@@ -23,12 +24,13 @@ cd python-for-cybersecurity
 python3 basic_concepts/0-hello-world.py
 ```
 
-Then try a first security script, which shows the security headers a website sends:
+Then try some security scripts. They need Python 3.9 or later and no extra packages:
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
-pip install requests validators colorama
-python3 web_security/security_header_info.py https://example.com
+cd security_scripts
+python3 sql_injection_demo.py
+python3 ssh_bruteforce_detector.py sample_data/auth.log
+python3 secrets_finder.py sample_data/leaky_config.txt
 ```
 
 **Only scan systems you own or have written permission to test.**

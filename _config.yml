@@ -11,6 +11,7 @@ exclude:
   - exercises/
   - projects/
   - real_world_examples/
+  - security_scripts/
   - web_security/
   - "*.py"
   - requirements.txt
