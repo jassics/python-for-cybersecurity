@@ -22,7 +22,7 @@ if len(sys.argv) == 2:
 
             print("Request Method: {}".format(url_request.request.method))
 
-            response_security_headers = ['Server', 'Content-Type', 'Via', 'X-Frame-Options','X-Powered-By', 'Strict-Transport-Security:', 
+            response_security_headers = ['Server', 'Content-Type', 'Via', 'X-Frame-Options','X-Powered-By', 'Strict-Transport-Security', 
                                 'X-Content-Type-Options', 'X-XSS-Protection', 'X-Permitted-Cross-Domain-Policies', 'Set-Cookie', 'Cache-Control',
                                 'Transfer-Encoding', 'Access-Control-Allow-Methods', 'Access-Control-Allow-Origin', 'Content-Security-Policy', 'Referrer-Policy']
             for header in response_security_headers:
