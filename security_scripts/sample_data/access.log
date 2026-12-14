@@ -1,0 +1,7 @@
+198.51.100.7 - - [14/Dec/2026:10:00:01 +0000] "GET / HTTP/1.1" 200 5120 "-" "Mozilla/5.0"
+198.51.100.7 - - [14/Dec/2026:10:00:04 +0000] "GET /products?category=union+jackets&select=blue HTTP/1.1" 200 2310 "-" "Mozilla/5.0"
+203.0.113.50 - - [14/Dec/2026:10:02:10 +0000] "GET /products?id=1%27%20OR%20%271%27=%271 HTTP/1.1" 200 98211 "-" "sqlmap/1.8"
+203.0.113.50 - - [14/Dec/2026:10:02:12 +0000] "GET /products?id=1+UNION+SELECT+username,password+FROM+users HTTP/1.1" 500 312 "-" "sqlmap/1.8"
+203.0.113.77 - - [14/Dec/2026:10:05:31 +0000] "GET /download?file=%252e%252e%252f%252e%252e%252fetc%252fpasswd HTTP/1.1" 403 199 "-" "curl/8.5"
+203.0.113.77 - - [14/Dec/2026:10:05:40 +0000] "GET /.env HTTP/1.1" 404 153 "-" "curl/8.5"
+203.0.113.90 - - [14/Dec/2026:10:09:02 +0000] "GET /search?q=%3Cscript%3Ealert(1)%3C/script%3E HTTP/1.1" 200 1800 "-" "Mozilla/5.0"

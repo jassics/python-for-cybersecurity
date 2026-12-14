@@ -1,0 +1,9 @@
+Practice report. All addresses are reserved for documentation.
+
+The email came from billing[@]invoices-portal[.]example and linked to
+hxxps://invoices-portal[.]example/view/invoice.pdf. Opening invoice.exe made
+the computer contact 203.0.113.50 and 198[.]51[.]100[.]23. The version string
+999.1.1.1 in the file is not an address.
+
+The attacker used CVE-2021-44228 to move to a second server.
+File hash: 3f2a9c4d5e6b7a8091a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708

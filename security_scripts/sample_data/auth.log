@@ -1,0 +1,10 @@
+Dec 14 09:14:02 web01 sshd[811]: Accepted publickey for asha from 198.51.100.7 port 50022 ssh2: ED25519 SHA256:examplefingerprint
+Dec 14 09:15:01 web01 sshd[902]: Failed password for root from 203.0.113.50 port 40112 ssh2
+Dec 14 09:15:04 web01 sshd[902]: Failed password for invalid user admin from 203.0.113.50 port 40114 ssh2
+Dec 14 09:15:07 web01 sshd[902]: Failed password for invalid user test from 203.0.113.50 port 40116 ssh2
+Dec 14 09:15:11 web01 sshd[902]: Failed password for deploy from 203.0.113.50 port 40118 ssh2
+Dec 14 09:15:15 web01 sshd[902]: Failed password for deploy from 203.0.113.50 port 40120 ssh2
+Dec 14 09:15:19 web01 sshd[902]: Failed password for deploy from 203.0.113.50 port 40122 ssh2
+Dec 14 09:15:24 web01 sshd[902]: Accepted password for deploy from 203.0.113.50 port 40124 ssh2
+Dec 14 09:40:00 web01 sshd[950]: Failed password for asha from 198.51.100.7 port 50100 ssh2
+Dec 14 09:40:06 web01 sshd[950]: Accepted password for asha from 198.51.100.7 port 50100 ssh2
