@@ -61,6 +61,8 @@ From the top folder of the repository:
 python3 -m unittest discover security_scripts/tests
 ```
 
+GitHub also runs them on every pull request.
+
 ## Exercises
 
 1. Make `ssh_bruteforce_detector.py` catch one username tried from many addresses.
