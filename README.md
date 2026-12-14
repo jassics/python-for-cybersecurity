@@ -1,11 +1,37 @@
-# Learning Python Basics with the Real World Examples
-This repository is meant to teach Python fundamentals with real-world examples.
-It would invoke some thoughts and logic inside you to go further.
+# Python for cybersecurity
 
-There are also lots of examples and exercises that you can do to become comfortable with Python Programming.
-Once you are comfortable with the basic concepts explained in this repository, you can practice the exercises mentioned in the exercise folder.
-Real-world examples are the examples you see around you on a regular basis, such as converting JSON to CSV, PDF to images, web scraping, etc.
+Learn Python by reading and running small scripts, then use it for security work. This repository has 108 scripts. It starts with the basics, moves on to everyday automation, and introduces security tasks such as checking a site's HTTP headers, scanning ports with Nmap and writing Burp Suite extensions.
 
+It is for beginners in Python who want to work in cybersecurity. Most of the scripts teach general Python. The security section is small and still growing, and [contributions](https://github.com/jassics/python-for-cybersecurity/blob/master/CONTRIBUTING.md) are welcome.
+
+## What is in this repository
+
+| Folder | What you learn |
+| --- | --- |
+| [`basic_concepts`](https://github.com/jassics/python-for-cybersecurity/tree/master/basic_concepts) | Numbers, strings, loops, data structures, functions, files, regex, classes and modules |
+| [`exercises`](https://github.com/jassics/python-for-cybersecurity/tree/master/exercises) | Short problems such as prime numbers, two sum and an in-memory database |
+| [`real_world_examples`](https://github.com/jassics/python-for-cybersecurity/tree/master/real_world_examples) | Everyday automation: link extraction, passwords and OTPs, PDFs, QR codes, speech and images |
+| [`web_security`](https://github.com/jassics/python-for-cybersecurity/tree/master/web_security) | HTTP header checks, port scanning with Nmap and Burp Suite extensions |
+| [`cryptography`](https://github.com/jassics/python-for-cybersecurity/tree/master/cryptography) | Encrypting and decrypting a message with Fernet |
+| [`projects`](https://github.com/jassics/python-for-cybersecurity/tree/master/projects) | Two larger apps: a GitHub bot and a music player |
+
+## Start here
+
+```bash
+git clone https://github.com/jassics/python-for-cybersecurity.git
+cd python-for-cybersecurity
+python3 basic_concepts/0-hello-world.py
+```
+
+Then try a first security script, which shows the security headers a website sends:
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install requests validators colorama
+python3 web_security/security_header_info.py https://example.com
+```
+
+**Only scan systems you own or have written permission to test.**
 
 ## Prerequisites
 1. Python 3.x preferably > 3.7
