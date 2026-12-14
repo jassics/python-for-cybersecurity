@@ -1,0 +1,16 @@
+# GitHub Pages: the site home page is README.md.
+title: Python for cybersecurity
+description: Python basics, exercises and security scripts with real-world examples
+theme: jekyll-theme-cayman
+plugins:
+  - jemoji
+# Publish the written guides only, not the code.
+exclude:
+  - basic_concepts/
+  - cryptography/
+  - exercises/
+  - projects/
+  - real_world_examples/
+  - web_security/
+  - "*.py"
+  - requirements.txt
